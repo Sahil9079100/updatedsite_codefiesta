@@ -40,3 +40,17 @@
 .read-the-docs {
   color: #888;
 }
+
+
+@keyframes conic-rotate {
+  from { --angle: 0deg; }
+  to { --angle: 360deg; }
+}
+
+.conic-animate {
+  --angle: 0deg;
+  background: conic-gradient(from var(--angle) at 50% 50%, #d97706, #fbbf24, #dc2626, #d97706);
+  animation: conic-rotate 8s linear infinite;
+  background-size: 200% 200%;
+}
+

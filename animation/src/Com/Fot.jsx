@@ -61,13 +61,13 @@ const Fot = ({ targetDate = "2025-09-10T00:00:00" }) => {
 
           {/* Register Button (unchanged) */}
           <a
-            href="https://vision.hack2skill.com/event/codefiestahackathon4/?utm_source=hack2skill&utm_medium=homepage&sectionid=68b6a3a3582ebb0d914d46aa"
+            href="#"
             target="_blank"
             rel="noopener noreferrer"
             className="group relative inline-block rounded-[9px] px-[1.5px] py-[1.5px] bg-gradient-to-r from-pink-500 via-purple-500 to-blue-600"
           >
             <button className="relative z-10 bg-gray-900 text-white px-14 py-4 rounded-lg font-medium text-2xl transition-colors duration-300">
-              REGISTER NOW
+              REGISTER CLOSED
             </button>
 
             <span className="absolute inset-0 rounded-lg bg-gradient-to-r blur-lg from-pink-700 via-purple-600 to-blue-600 opacity-0 transition duration-500 group-hover:opacity-100 group-hover:scale-110"></span>
@@ -125,14 +125,14 @@ const Fot = ({ targetDate = "2025-09-10T00:00:00" }) => {
         </div>
 
         {/* Bottom Links */}
-        <div className="flex flex-col sm:flex-row justify-center lg:justify-end items-center gap-6 mt-8 pt-8 border-t border-white/20">
+        {/* <div className="flex flex-col sm:flex-row justify-center lg:justify-end items-center gap-6 mt-8 pt-8 border-t border-white/20">
           <a href="#privacy" className="text-blue-200 hover:text-pink-400 text-sm transition-colors">
             Privacy Policy
           </a>
           <a href="#terms" className="text-blue-200 hover:text-pink-400 text-sm transition-colors">
             Terms & Conditions
           </a>
-        </div>
+        </div> */}
       </div>
     </footer>
   );

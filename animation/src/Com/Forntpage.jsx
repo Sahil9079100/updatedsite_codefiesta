@@ -253,7 +253,7 @@ const Forntpage = () => {
                   color: "#fff",
                 }}
               >
-                🚨Registration is closing soon! Last date: 30th September till 11:00 AM🚨
+                <span className='bg-gradient-to-r from-[#d97706] to-[#dc2626] text-transparent bg-clip-text'> || </span>Problem Statements are live!  <span className='bg-gradient-to-r from-[#d97706] to-[#dc2626] text-transparent bg-clip-text'> ||</span>&nbsp; &nbsp; &nbsp; &nbsp;
               </span>
             ))}
           </motion.div>
