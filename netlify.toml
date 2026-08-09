@@ -1,9 +1,5 @@
 [build]
-  # Keep base as root so Netlify doesn't get confused
   base = ""
-  
-  # Run the build command specifically targeting the folder
-  command = "cd animation && npm run build"
-  
-  # Direct Netlify straight to the final output folder from the root
+  # Add "npm install" inside the folder before running the build
+  command = "cd animation && npm install && npm run build"
   publish = "animation/dist"
