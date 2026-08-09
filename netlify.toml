@@ -1,9 +1,9 @@
 [build]
-  # Tell Netlify to enter your 'animation' folder first
-  base = "animation"
+  # Keep base as root so Netlify doesn't get confused
+  base = ""
   
-  # Command to run inside that folder
-  command = "npm run build"
+  # Run the build command specifically targeting the folder
+  command = "cd animation && npm run build"
   
-  # Look for the built output directly inside 'animation/dist'
-  publish = "dist"
+  # Direct Netlify straight to the final output folder from the root
+  publish = "animation/dist"
